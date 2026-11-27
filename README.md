@@ -70,3 +70,12 @@ npm run summary
 ```
 
 Each version installs into `work/<version>/`. Do not install browsers for two versions at the same time: one install can remove another version's browser.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Playwright --update-snapshots Overwrote a Good Baseline and Passed: 226 of 226 Runs](https://garyparker.dev/blog/playwright-update-snapshots-unstable-page)
+- Video: [youtu.be/TmrL7e_05fU](https://youtu.be/TmrL7e_05fU)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
